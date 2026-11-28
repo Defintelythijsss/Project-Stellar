@@ -90,3 +90,5 @@ Stay tuned for future updates!
 ---
 
 <sub>Disclaimer: Project Stellar is an unofficial, independent community project and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related trademarks belong to their respective owners.</sub>
+
+<sub>Disclamer: There are some fake project trying to pose as us to get you to download THEIR malware. We are not affiliated with them in any way shape or form. Please be ware of this.<sub>
